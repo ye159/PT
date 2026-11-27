@@ -68,3 +68,11 @@ DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,madouqu.com
 # AVDB-r18
 DOMAIN-SUFFIX,r18.dev
+# > muse.ai
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaivm.com
